@@ -9,7 +9,8 @@
         posts: [PostObject#1, PostObject#2],
         followers: [UserObject#1, UserObject#2],
         following: [UserObject#3, UserObject#4],
-        likedPostIds: [1, 2, 3, 5]
+        likedPostIds: [1, 2, 3, 5],
+        userBio: "my profile is so cool"
       },
       2: {
         id: 2,
@@ -18,7 +19,8 @@
         posts: [PostObject#12, PostObject#21],
         followers: [UserObject#11, UserObject#213],
         following: [UserObject#346, UserObject#421],
-        likedPostIds: [1, 2, 3, 5]
+        likedPostIds: [1, 2, 3, 5],
+        userBio: ""
       },
     },
     posts: {
